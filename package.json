@@ -1,0 +1,13 @@
+{
+  "name": "ny-private-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Password-protected page for Render",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
